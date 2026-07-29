@@ -1,10 +1,10 @@
 # University Admission Prediction
 
-A machine learning project that predicts a student's probability of admission based on academic and profile-related factors using Linear Regression and Random Forest models.
+A machine learning project that predicts the probability of university admission based on an applicant's academic profile.
 
 ## 📊 Project Overview
 
-This project analyzes student academic data and builds machine learning models to predict the probability of university admission. The project includes data preprocessing, exploratory data analysis, model training, performance evaluation, and comparison of Linear Regression and Random Forest models.
+This project uses machine learning to analyze academic and profile-related factors that may influence a student's probability of receiving university admission. The project includes data preprocessing, exploratory data analysis, model training, prediction, and performance evaluation.
 
 ## 🛠️ Technologies Used
 
@@ -14,43 +14,33 @@ This project analyzes student academic data and builds machine learning models t
 - Matplotlib
 - Seaborn
 - Scikit-learn
-- Jupyter Notebook
 
-## 🤖 Machine Learning Models
+## 📌 Input Features
 
-### Linear Regression
-
-Linear Regression was used as a baseline model to predict the probability of university admission based on the input features.
-
-### Random Forest Regressor
-
-Random Forest was used to capture complex relationships between student profile features and admission probability.
-
-## 📌 Project Workflow
-
-1. Loaded and explored the university admission dataset
-2. Checked data types and missing values
-3. Performed data cleaning and preprocessing
-4. Conducted exploratory data analysis (EDA)
-5. Selected relevant input features
-6. Split the dataset into training and testing sets
-7. Trained Linear Regression and Random Forest models
-8. Evaluated and compared model performance
-9. Generated admission probability predictions
-
-## 📈 Features Used
+The model may use academic factors such as:
 
 - GRE Score
 - TOEFL Score
 - University Rating
 - Statement of Purpose (SOP)
 - Letter of Recommendation (LOR)
-- Undergraduate CGPA
+- CGPA
 - Research Experience
 
-## 📏 Model Evaluation
+## 📌 Project Workflow
 
-The models were evaluated using regression performance metrics such as:
+1. Loaded and explored the university admission dataset
+2. Checked and handled missing or inconsistent values
+3. Performed exploratory data analysis (EDA)
+4. Selected relevant input features
+5. Split the data into training and testing sets
+6. Trained the machine learning model
+7. Predicted the probability of admission
+8. Evaluated model performance
+
+## 📈 Model Evaluation
+
+The model was evaluated using regression metrics such as:
 
 - Mean Absolute Error (MAE)
 - Mean Squared Error (MSE)
@@ -59,12 +49,11 @@ The models were evaluated using regression performance metrics such as:
 
 ## ✨ Key Features
 
-- University admission probability prediction
-- Data preprocessing and feature analysis
-- Exploratory data analysis and visualization
-- Linear Regression model implementation
-- Random Forest model implementation
-- Model performance comparison
+- Admission probability prediction
+- Academic profile analysis
+- Data visualization
+- Feature analysis
+- Model performance evaluation
 
 ## 📁 Project Structure
 
