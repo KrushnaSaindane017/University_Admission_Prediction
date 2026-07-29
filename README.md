@@ -73,6 +73,12 @@ university-admission-prediction/
 
 🔗 **Live Application:** [University Admission Prediction App](https://university-admission-prediction-017.streamlit.app/)
 
+
+## 🎯 Project Objective
+
+The objective of this project is to analyze the factors affecting university admission and build a machine learning model to estimate an applicant's admission probability.
+
+
 ## 👤 Author
 
 **Krushna Saindane**  
